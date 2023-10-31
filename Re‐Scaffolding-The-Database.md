@@ -12,4 +12,4 @@
 ```bash
   dotnet ef dbcontext scaffold "Host=nutrinova-db;Port=5432;Database=nutrinovadb;Username=admin;Password=Pleasegivemecoke!" Npgsql.EntityFrameworkCore.PostgreSQL --project ./NutrinovaData/ -c NutrinovaDbContext --context-dir ./ -o Entities -f --no-onconfiguring
 ```
-  - Double Check to make sure no sensative information is exposed
+  - Double Check to make sure no sensitives information is exposed
