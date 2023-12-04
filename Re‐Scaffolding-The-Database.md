@@ -9,7 +9,13 @@
 # Once Database Built 
   - Run this command in the nutrinova-api to rescaffold the database
   - Fix any errors/warnings from the scaffold command
+### Nerds
 ```bash
   dotnet ef dbcontext scaffold "Host=nutrinova-db;Port=5432;Database=nutrinovadb;Username=admin;Password=Pleasegivemecoke!" Npgsql.EntityFrameworkCore.PostgreSQL --project ./NutrinovaData/ -c NutrinovaDbContext --context-dir ./ -o Entities -f --no-onconfiguring
+```
+
+### Chads
+``` bash
+dotnet ef dbcontext scaffold "Host=localhost;Port=5432;Database=nutrinovadb;Username=admin;Password=Pleasegivemecoke!" Npgsql.EntityFrameworkCore.PostgreSQL --project ./NutrinovaData/ -c NutrinovaDbContext --context-dir ./ -o Entities -f --no-onconfiguring
 ```
   - Double Check to make sure no sensitives information is exposed
